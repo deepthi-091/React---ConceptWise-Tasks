@@ -1,0 +1,23 @@
+.acesscontrol{
+    border: 1px solid black;
+    max-width: 40%;
+    display:flex;
+    flex-direction: column;
+    gap: 0.5em;
+    align-items: center;
+}
+button{
+    max-width: 50%;
+    text-align: center;
+    color: white;
+    background: #1e90ff;
+    border: none;
+    border-radius: 0.5em;
+    padding: 0.5em;
+}
+.sucess{
+    color: green;
+}
+.error{
+    color: red;
+}

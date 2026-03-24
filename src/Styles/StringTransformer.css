@@ -1,0 +1,46 @@
+.string-tool {
+  border: 2px solid #333;
+  border-radius: 8px;
+  padding: 20px;
+  width: 350px;
+  margin: 30px auto;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.string-tool input {
+  width: 80%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.string-tool button {
+  background-color: #1e90ff;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.3s ease;
+}
+
+.string-tool button:hover {
+  background-color: #0d6efd;
+}
+
+.string-tool pre {
+  text-align: left;
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 12px;
+  border-radius: 5px;
+  margin-top: 15px;
+  font-size: 14px;
+  white-space: pre-wrap; /* keeps formatting but wraps text */
+}
