@@ -1,0 +1,19 @@
+
+button{
+    background-color: black;
+    max-width: 20%;
+}
+input{
+    border: 1px solid blue;
+    max-width: 20%;
+    margin-bottom: 1em;
+}
+p{
+    background-color: blue;
+    color: white;
+    max-width: 20%;
+    margin-top: 20px;
+    border: none;
+    border-radius: 1em;
+    padding: 0.5em;
+}

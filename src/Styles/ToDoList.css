@@ -1,0 +1,48 @@
+/* 1. Overall container */
+ul {
+  list-style-type: none;   /* remove default bullets */
+  padding: 0;
+}
+
+/* 2. Input and Add button */
+input[type="text"] {
+  padding: 8px;
+  margin-right: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+button {
+  padding: 6px 12px;
+  margin-left: 5px;
+  border: none;
+  border-radius: 4px;
+  background-color: #007bff; /* blue */
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0056b3; /* darker blue on hover */
+}
+
+/* 3. Task list items */
+li {
+  display: flex;              /* align items horizontally */
+  align-items: center;
+  justify-content: space-between;
+  margin: 8px 0;
+  padding: 8px;
+  border: 1px solid #eee;
+  border-radius: 4px;
+}
+
+/* 4. Completed vs incompleted tasks */
+.completed {
+  text-decoration: line-through; /* strike-through text */
+  color: gray;
+}
+
+.incompleted {
+  color: black;
+}
